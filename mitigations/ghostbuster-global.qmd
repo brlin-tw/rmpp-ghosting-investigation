@@ -1,0 +1,25 @@
+; SPDX-FileCopyrightText: 2026 林博仁(Buo-ren Lin) <buo.ren.lin@gmail.com>
+; SPDX-License-Identifier: CC-BY-SA-4.0+
+; Global 5-finger swipe right ghosting clear gesture for GesturesWindow.qml (xochitl 3.29.x)
+
+AFFECT [[17477757197668945522]]
+    IMPORT [[7011720518960720364]] [[180922.180921]]
+
+    TRAVERSE ?#[[988484618983443788]]
+        LOCATE AFTER ALL
+        INSERT {
+            ~&8545339034058226003&~ {
+                ~&5972374&~: globalGhostbusterFilter
+                ~&8399878573055752961&~: "global-ghost-buster"
+                ~&254549375155946341&~: ~&6504254477&~.~&254549375155946341&~
+                ~&7712927726759444&~: 0.3 * ~&6504254477&~.~&496707965879903317&~
+                ~&254526613107157226&~: ~&5971598&~.point(1, 0)
+                ~&6503646466&~: ~&233700893330570&~(0, 0, ~&6504254477&~.~&214646099849&~, ~&6504254477&~.~&7082729686082&~)
+                ~&233727659172727&~: 5
+                ~&495358363329399331&~: {
+                    ~&6687579895491175043&~.clearGhosting(~&6687579895491175043&~.BlinkNow);
+                }
+            }
+        }
+    END TRAVERSE
+END AFFECT

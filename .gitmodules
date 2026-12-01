@@ -32,3 +32,6 @@
 	url = https://gitlab.com/brlin/implementing-new-features.git
 	ignore = dirty
 	shallow = true
+[submodule "Xovi Extensions"]
+	path = references/xovi-qmd-extensions
+	url = https://github.com/rmitchellscott/xovi-qmd-extensions.git

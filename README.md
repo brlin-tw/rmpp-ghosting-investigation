@@ -21,6 +21,10 @@ Summary:
 * The installed `ghostbuster.qmd` patch only adds a 5-finger manual refresh gesture (`ghostBuster.forceClearNow("5-finger gesture")`) in `SceneViewGestures.qml`.
 * In `xochitl` (`3.29.1.0` beta), `GhostBuster_Gallery3` has no periodic refresh timer, and `IGhostBuster::ViewChangeMode` only triggers `BlinkLater` on modal/global transitions—not during normal main-interface (Navigator/library) browsing—causing partial updates in `EPFramebufferAcep2::updateRegion` to accumulate ghosting indefinitely.
 
+## Mitigations
+
+* [mitigations/ghostbuster-global.qmd](mitigations/ghostbuster-global.qmd): `qt-resource-rebuilder` QMD patch for `/qt/qml/xofm/modules/gestures/global/qml/GesturesWindow.qml` that binds a global 5-finger swipe-right gesture (`TouchAreaSwipeFilter`) to `EPFramebuffer.clearGhosting(EPFramebuffer.BlinkNow)` so manual refreshes also work in the main (non-reader) interface without triggering underlying UI elements.
+
 ## Licensing
 
 Unless otherwise noted([comment headers](https://reuse.software/spec-3.3/#comment-headers)/[REUSE.toml](https://reuse.software/spec-3.3/#reusetoml)), this product is licensed under [the 4.0 International version of the Creative Commons Attributions-SharedAlike license](https://creativecommons.org/licenses/by-sa/4.0/), or any of its more recent versions of your preference.
