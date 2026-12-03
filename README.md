@@ -25,6 +25,8 @@ Summary:
 
 * [mitigations/ghostbuster-global.qmd](mitigations/ghostbuster-global.qmd): `qt-resource-rebuilder` QMD patch for `/qt/qml/xofm/modules/gestures/global/qml/GesturesWindow.qml` that binds a global 5-finger swipe-right gesture (`TouchAreaSwipeFilter`) to `EPFramebuffer.clearGhosting(EPFramebuffer.BlinkNow)` so manual refreshes also work in the main (non-reader) interface without triggering underlying UI elements.
 
+  Note that this is for firmware version 3.29.1.0 beta, and may not be applicable to other versions.
+
 ## Licensing
 
 Unless otherwise noted([comment headers](https://reuse.software/spec-3.3/#comment-headers)/[REUSE.toml](https://reuse.software/spec-3.3/#reusetoml)), this product is licensed under [the 4.0 International version of the Creative Commons Attributions-SharedAlike license](https://creativecommons.org/licenses/by-sa/4.0/), or any of its more recent versions of your preference.
